@@ -141,6 +141,14 @@ of the interesting ones:
     comes from the <code>t3-code</code> Homebrew cask. Not covered by
     <code>enableAll</code>. Disabled by default.
   </dd>
+  <dt>dotfiles.agents.commitAttribution</dt>
+  <dd>
+    Lets coding agents add lines such as <code>Co-Authored-By: Claude</code>
+    to commits and pull requests. While it's off, the development profile
+    merges empty <code>attribution</code> values into
+    <code>~/.claude/settings.json</code>. Codex takes this setting from the
+    ChatGPT account instead. Disabled by default.
+  </dd>
 </dl>
 
 [files]: ../../files
