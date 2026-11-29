@@ -122,7 +122,7 @@ non-`main` branches into `main` or you'll end up with non-common
 platform-specific stuff in `main`.
 
 <!-- prettier-ignore-start -->
-[build-badge]: https://github.com/midchildan/dotfiles/actions/workflows/build.yaml/badge.svg
-[build-url]: https://github.com/midchildan/dotfiles/actions/workflows/build.yaml
+[build-badge]: https://github.com/iqot/dotfiles/actions/workflows/build.yaml/badge.svg
+[build-url]: https://github.com/iqot/dotfiles/actions/workflows/build.yaml
 [nix-shell]: https://nixos.wiki/wiki/Development_environment_with_nix-shell
 <!-- prettier-ignore-end -->
