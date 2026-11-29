@@ -30,6 +30,7 @@
       "krita"
       "netnewswire"
       "t3-code"
+      "tinycast"
       "wireshark-app"
       "zotero"
     ];
