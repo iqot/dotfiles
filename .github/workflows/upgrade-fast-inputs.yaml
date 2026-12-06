@@ -22,7 +22,7 @@ jobs:
       - name: Update flake inputs
         run: >-
           nix flake update nix-claude-code codex-cli-nix herdr-nix agent-skills
-          vercel-skills mattpocock-skills
+          vercel-skills mattpocock-skills pstack-claude
       - name: Create Pull Request
         id: cpr
         uses: peter-evans/create-pull-request@v8.1.3
@@ -34,7 +34,7 @@ jobs:
           title: "chore(deps): update fast-moving flake inputs"
           commit-message: "chore(deps): update fast-moving flake inputs"
           body: |
-            - Update nix-claude-code, codex-cli-nix, herdr-nix, and agent skills flake inputs
+            - Update nix-claude-code, codex-cli-nix, herdr-nix, and agent skills (including pstack-claude) flake inputs
       # Auto-merge waits for the required checks on main and never merges a
       # conflicting PR.
       - name: Enable auto-merge

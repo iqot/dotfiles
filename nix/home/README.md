@@ -135,17 +135,67 @@ of the interesting ones:
   <dt>dotfiles.profiles.t3code.enable</dt>
   <dd>
     Configures T3 Code. Pick agents with
-    <code>dotfiles.profiles.t3code.providers</code> and choose
-    <code>"desktop"</code> or <code>"server"</code> (headless, localhost only)
-    with <code>dotfiles.profiles.t3code.mode</code>. On macOS the app itself
-    comes from the <code>t3-code</code> Homebrew cask. Not covered by
+    <code>dotfiles.profiles.t3code.providers</code>; each one runs the binary
+    from <code>dotfiles.agents</code>. Choose <code>"desktop"</code> or
+    <code>"server"</code> (headless <code>t3 serve</code>) with
+    <code>dotfiles.profiles.t3code.mode</code>. On macOS the app itself comes
+    from the <code>t3-code</code> Homebrew cask. Not covered by
     <code>enableAll</code>. Disabled by default.
+  </dd>
+  <dt>dotfiles.profiles.t3code.server.{host,port}</dt>
+  <dd>
+    Address and port for server mode. The host defaults to
+    <code>127.0.0.1</code>, and the port to T3 Code's own default. Set either
+    to <code>null</code> to omit the flag. Extra flags still go in
+    <code>programs.t3code.server.extraArgs</code>.
+  </dd>
+  <dt>dotfiles.profiles.t3code.telemetry</dt>
+  <dd>
+    Lets T3 Code send telemetry. While it's off, environment variables switch
+    telemetry off in the session and the server. They include the generic
+    <code>DO_NOT_TRACK</code> and <code>OTEL_SDK_DISABLED</code>, which reach
+    everything started from a shell. Apps opened from the macOS Dock or Finder
+    don't see them, so also set
+    <code>managedPolicy.limits.telemetry = false</code> there. Disabled by
+    default.
+  </dd>
+  <dt>dotfiles.profiles.t3code.managedPolicy</dt>
+  <dd>
+    A T3 Code managed policy, such as <code>limits.telemetry = false</code>.
+    Nix-built T3 Code checks it with <code>t3 policy check</code> at build time.
+    The policy file is root-owned, so install it with
+    <code>t3code-install-policy</code>; activation warns while the installed
+    copy is out of date. Null by default.
+  </dd>
+  <dt>dotfiles.agents.{claude,codex,antigravity}</dt>
+  <dd>
+    Coding agents, all enabled by the development profile. Each has
+    <code>enable</code> (put it on the PATH), <code>package</code>,
+    <code>withNode</code> (give it Node.js without putting Node on the
+    interactive PATH) and <code>extraWrapperArgs</code>. The read-only
+    <code>finalPackage</code> is the wrapped result, which T3 Code uses too.
+    Claude also takes <code>pluginDirs</code> and <code>settings</code>, both
+    passed on every run.
+  </dd>
+  <dt>dotfiles.agents.pstack.enable</dt>
+  <dd>
+    Adds <a href="https://github.com/michael-denyer/pstack-claude">pstack</a>:
+    a Claude Code plugin, plus <code>pstack-*</code> skills for Codex and
+    Antigravity. Enabled by the development profile.
+  </dd>
+  <dt>dotfiles.agents.skills</dt>
+  <dd>
+    Installs agent skills through <code>programs.agent-skills</code> for every
+    enabled agent. Toggle bundles with
+    <code>dotfiles.agents.skills.bundles.{vercel,mattpocock,pstack}.enable</code>.
+    A machine's own <code>programs.agent-skills.skills.enableAll</code> adds to
+    the bundles rather than replacing them. Enabled by the development profile.
   </dd>
   <dt>dotfiles.agents.commitAttribution</dt>
   <dd>
     Lets coding agents add lines such as <code>Co-Authored-By: Claude</code>
-    to commits and pull requests. While it's off, the development profile
-    merges empty <code>attribution</code> values into
+    to commits and pull requests. While it's off and Claude Code is enabled,
+    empty <code>attribution</code> values are merged into
     <code>~/.claude/settings.json</code>. Codex takes this setting from the
     ChatGPT account instead. Disabled by default.
   </dd>

@@ -7,6 +7,7 @@
 
 let
   cfg = config.dotfiles.agents;
+  t3code = config.dotfiles.profiles.t3code;
   jq = lib.getExe pkgs.jq;
 
   # Empty strings hide the trailer and the PR footer. sessionUrl drops the
@@ -47,7 +48,8 @@ in
   # The keys are merged into ~/.claude/settings.json rather than managing the
   # file outright. Claude Code writes that file itself (/model, /config), and
   # a read-only store symlink would make those changes vanish.
-  config = lib.mkIf config.dotfiles.profiles.development.enable {
+  # T3 Code can drive Claude even when it's kept off the PATH.
+  config = lib.mkIf (cfg.claude.enable || (t3code.enable && lib.elem "claude" t3code.providers)) {
     home.activation.claudeAttribution = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
       settings="${config.home.homeDirectory}/.claude/settings.json"
       if [[ -L $settings ]]; then

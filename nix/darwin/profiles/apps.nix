@@ -6,7 +6,15 @@
 }:
 
 {
-  options.dotfiles.profiles.apps.enable = lib.mkEnableOption "essential apps for Macs";
+  options.dotfiles.profiles.apps = {
+    enable = lib.mkEnableOption "essential apps for Macs";
+
+    t3code.enable = lib.mkOption {
+      type = lib.types.bool;
+      default = true;
+      description = "Whether to install T3 Code from its Homebrew cask.";
+    };
+  };
 
   config = lib.mkIf config.dotfiles.profiles.apps.enable {
     # Manage Homebrew with nix-darwin. Mainly useful for managing casks and
@@ -33,7 +41,8 @@
       "tinycast"
       "wireshark-app"
       "zotero"
-    ];
+    ]
+    ++ lib.optional config.dotfiles.profiles.apps.t3code.enable "t3-code";
 
     homebrew.masApps = {
       "uBlock Origin Lite" = 6745342698;
