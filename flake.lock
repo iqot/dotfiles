@@ -285,6 +285,22 @@
         "type": "github"
       }
     },
+    "pstack-claude": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796483784,
+        "narHash": "sha256-gf8XQu8K1HUCtYCvdnPU+sSUxfSuaKMDZxrXULAzcQA=",
+        "owner": "michael-denyer",
+        "repo": "pstack-claude",
+        "rev": "12c312016126ccb7243fb2e8103580ffbb1e0dde",
+        "type": "github"
+      },
+      "original": {
+        "owner": "michael-denyer",
+        "repo": "pstack-claude",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "agent-skills": "agent-skills",
@@ -300,6 +316,7 @@
         "nixos": "nixos",
         "nixpkgs": "nixpkgs",
         "pre-commit-hooks": "pre-commit-hooks",
+        "pstack-claude": "pstack-claude",
         "treefmt-nix": "treefmt-nix",
         "vercel-skills": "vercel-skills"
       }

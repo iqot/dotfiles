@@ -59,6 +59,7 @@ in
               overlays = [
                 inputs.self.overlays.default
                 inputs.nix-claude-code.overlays.default
+                inputs.codex-cli-nix.overlays.default
               ]
               ++ cfg.args.overlays;
             }
