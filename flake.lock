@@ -28,11 +28,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796350529,
-        "narHash": "sha256-rGiD0Lyd9Dz0i4QA7dnSLcOQ1aNuugSffBTJvZ946QU=",
+        "lastModified": 1796782389,
+        "narHash": "sha256-r5dJXALyUcjlQjprNXD/V3YFfDKBIUXehL8DgWg2Xk0=",
         "owner": "sadjow",
         "repo": "codex-cli-nix",
-        "rev": "36c2183cc060813fdd4259c8e7f536fef929ae1b",
+        "rev": "154f2d9382d1749fb67b2178a0c1ed5686229d13",
         "type": "github"
       },
       "original": {
@@ -197,11 +197,11 @@
     "mattpocock-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1796721584,
-        "narHash": "sha256-s94/7q35fb6EYrElqOZpOhc2SgxzG1WYgCCIiya75yM=",
+        "lastModified": 1796808531,
+        "narHash": "sha256-vgoOSkP9+dSqy/O9tmJw2JdtFRptEvM0/tXEK9A6J68=",
         "owner": "mattpocock",
         "repo": "skills",
-        "rev": "9169c92c5e536f285f006f878095963b4afc675e",
+        "rev": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
         "type": "github"
       },
       "original": {
@@ -217,11 +217,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796763660,
-        "narHash": "sha256-OI3JzHKQFcILIm3Q5li9iAsZtoOPsZPP16vcysQivCk=",
+        "lastModified": 1796842859,
+        "narHash": "sha256-CRZgwgIMv6m9Hp67x4qEsUHbRFc0m4svzM4pS++Rthk=",
         "owner": "ryoppippi",
         "repo": "nix-claude-code",
-        "rev": "ca7f5ba82b272eb81ce841a966d09af089e6194c",
+        "rev": "1019c7e69748a5aac682b1fadb23d77ef2fa8729",
         "type": "github"
       },
       "original": {
@@ -288,11 +288,11 @@
     "pstack-claude": {
       "flake": false,
       "locked": {
-        "lastModified": 1796731433,
-        "narHash": "sha256-IHKtoKfef0PZizsKo+5nA96N95gIIsn99fFrEYUlXDs=",
+        "lastModified": 1796846577,
+        "narHash": "sha256-GCsQ0Hi8GcaU4K9F+G+0pQKOsOlbzSbpxCVkh9GH/vY=",
         "owner": "michael-denyer",
         "repo": "pstack-claude",
-        "rev": "dd13d7a8dd3fce3f477e57ecdd2e75775c8adbd4",
+        "rev": "83e5ca3def271025f0b7fa4b896dedfbfb2eb7d5",
         "type": "github"
       },
       "original": {
@@ -374,11 +374,11 @@
     "vercel-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1796752342,
-        "narHash": "sha256-ZB1hiLH2aS2EtpJ0oldF19MxH+uEmUa8nAq2ZPaMUxQ=",
+        "lastModified": 1796797551,
+        "narHash": "sha256-dfDLEc6s6rA2GN6CJAV7eO/DE4wZXOQ27ziRPCtK8W0=",
         "owner": "vercel-labs",
         "repo": "skills",
-        "rev": "1c51a11654c2a8eded1b2ab21f48c76d18795ab2",
+        "rev": "b8bd9835b665fc434c9ed54247a5f320a4208707",
         "type": "github"
       },
       "original": {
