@@ -197,11 +197,11 @@
     "mattpocock-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1797067257,
-        "narHash": "sha256-bP71OFKDmF7CRKS2glHeLjGwFMB/+DvgpOgayekyYTA=",
+        "lastModified": 1797195124,
+        "narHash": "sha256-TQ9u761p/w+030/ALl6zd4IPZ/LRiMHJ8NQYOMSLBE0=",
         "owner": "mattpocock",
         "repo": "skills",
-        "rev": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+        "rev": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
         "type": "github"
       },
       "original": {
@@ -288,11 +288,11 @@
     "pstack-claude": {
       "flake": false,
       "locked": {
-        "lastModified": 1797117572,
-        "narHash": "sha256-3X4thxgJxb2Jb6OQF6ySVihvMLFKuo7XqeIMbWhFLyA=",
+        "lastModified": 1797210775,
+        "narHash": "sha256-oPgsLVVL+XEvculatL7Bl2AKgdcqTvi/+ZQea54KhcA=",
         "owner": "michael-denyer",
         "repo": "pstack-claude",
-        "rev": "6ebb13ae532cc41940b4b03a1034cb2bcf981fbb",
+        "rev": "726be70f854ff10b6ec6dd38c1d5a5f10b8fcc73",
         "type": "github"
       },
       "original": {
