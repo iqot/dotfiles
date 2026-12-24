@@ -217,11 +217,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797994724,
-        "narHash": "sha256-jsceA6JAm+PTwZSM6xFHY3CTtJp5Q52MCD+vmNvWuB0=",
+        "lastModified": 1798100493,
+        "narHash": "sha256-JmILMdSeRfktJIsiyOCBb2qNXvq2SGKAWmn2St/EXRg=",
         "owner": "ryoppippi",
         "repo": "nix-claude-code",
-        "rev": "a9bd4cac23670de1b2c92582b719db42f13f45b7",
+        "rev": "bd296ded72a124149ed4c900a1e69029fca4442f",
         "type": "github"
       },
       "original": {
@@ -288,11 +288,11 @@
     "pstack-claude": {
       "flake": false,
       "locked": {
-        "lastModified": 1798044402,
-        "narHash": "sha256-XjT1Ult9cEYnrW7kfzb6uUfoLgCBxNg9tMfXmZrZhjQ=",
+        "lastModified": 1798128584,
+        "narHash": "sha256-PRD6XLseiWjj5IHMmxhRkXVZY8tIcDAXj824rfstlKc=",
         "owner": "michael-denyer",
         "repo": "pstack-claude",
-        "rev": "bc412c4a49144202abf69a9c51abc3b85829abca",
+        "rev": "6c45794659d458f30857cb78880a4f926cda7a75",
         "type": "github"
       },
       "original": {
