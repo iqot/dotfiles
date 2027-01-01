@@ -305,11 +305,11 @@
     "pstack-claude": {
       "flake": false,
       "locked": {
-        "lastModified": 1798647670,
-        "narHash": "sha256-YsOwhYS2CAN36xveinONn3gCRQEyFAhGFCidWGfbL2I=",
+        "lastModified": 1798748281,
+        "narHash": "sha256-o98Ebn5rFnyzFRhXBQXXcVejzwZdOUr2mJA6CtAYilo=",
         "owner": "michael-denyer",
         "repo": "pstack-claude",
-        "rev": "eeeed4acaf1d6b6cf4680b48c3d1510f659b8a68",
+        "rev": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
         "type": "github"
       },
       "original": {
