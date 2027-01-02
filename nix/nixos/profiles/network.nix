@@ -40,8 +40,10 @@ in
     services.avahi = {
       enable = lib.mkDefault true;
       nssmdns4 = lib.mkDefault true;
-      publish.enable = lib.mkDefault true;
-      publish.addresses = lib.mkDefault true;
+      settings.publish = {
+        disable-publishing = lib.mkDefault false;
+        publish-addresses = lib.mkDefault true;
+      };
     };
 
     services.openssh = lib.mkIf hasInteractiveCfg {
